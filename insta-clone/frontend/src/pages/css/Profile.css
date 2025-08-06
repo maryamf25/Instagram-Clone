@@ -1,0 +1,195 @@
+.user-profile {
+  max-width: 100vw;;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+
+}
+
+.profile-pic {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 2rem;
+}
+
+.profile-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+}
+
+.profile-info h2 {
+  margin: 0;
+  font-size: 1.8rem;
+      text-align: left;
+      
+
+}
+.profile-info p {
+  margin: 0;
+    text-align: left;
+}
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin: 1rem 0;
+}
+
+.stats span {
+  font-size: 1rem;
+}
+
+.bio p {
+  margin: 0.2rem 0 0 0;
+}
+
+.edit-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.edit-modal-content {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px 24px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.3s ease;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.edit-profile-form input[type="text"],
+.edit-profile-form textarea {
+  border: 1px solid #dbdbdb;
+  padding: 10px 14px ;
+  border-radius: 8px;
+  font-size: 14px;
+  resize: none;
+  transition: border-color 0.2s;
+}
+.edit-profile-form textarea{
+    min-height: 40px;
+    padding: 10px 0px;
+}
+.edit-profile-form input:focus,
+.edit-profile-form textarea:focus {
+  outline: none;
+  border-color: #0095f6;
+  box-shadow: 0 0 0 1.5px #0095f6;
+}
+
+.profile-pic-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #eee;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+.edit-modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.edit-modal-buttons button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.edit-modal-buttons button[type="submit"] {
+  background-color: #0095f6;
+  color: white;
+}
+
+.edit-modal-buttons button[type="submit"]:hover {
+  background-color: #007fd1;
+}
+
+.edit-modal-buttons button[type="button"] {
+  background-color: #efefef;
+  color: #333;
+}
+
+.edit-modal-buttons button[type="button"]:hover {
+  background-color: #e2e2e2;
+}
+
+.edit-btn , .follow-btn{
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+.edit-btn:hover, .follow-btn:hover {
+  background-color: #007fd1;
+}
+.following-btn {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #a5a5a5ff;;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.following-btn:hover {
+  background-color: #6d6d6dff;
+}

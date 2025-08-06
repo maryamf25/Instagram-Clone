@@ -1,0 +1,24 @@
+.no-posts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  border-top: 2px solid #bdb9b9ff;
+  margin-bottom: 0;
+}
+
+.post-grid {
+    padding-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 0fr);
+  gap: 1rem;
+  /* border-top: 2px solid #bdb9b9ff; */
+}
+
+.grid-image {
+  width: 291px;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+}

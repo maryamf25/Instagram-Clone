@@ -1,0 +1,42 @@
+.notifications-container {
+  max-width: 100vw;
+  margin: auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+.no-notifications {
+  text-align: center;
+  color: #777;
+  font-size: 1.2rem;
+}
+
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 0;
+}
+
+.notif-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.notif-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.notif-post-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+}

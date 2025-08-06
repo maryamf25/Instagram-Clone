@@ -1,0 +1,113 @@
+.post-card {
+  background-color: white;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+}
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  font-size: 20px;
+  gap: 15px;
+}
+
+.icon {
+  cursor: pointer;
+}
+
+.post-likes {
+  padding: 0 10px;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: left;
+}
+
+.post-caption {
+  padding: 0 10px 8px;
+  font-size: 14px;
+text-align: left;
+
+}
+.view-comments {
+  padding: 0 10px 8px;
+  font-size: 14px;
+text-align: left;
+cursor: pointer;
+color: #555555	;
+
+}
+.post-comments {
+  padding: 0 10px 10px;
+  font-size: 14px;
+  color: #333;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.comment-form {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #eee;
+}
+
+.comment-form input {
+  flex: 1;
+  border: none;
+  padding: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.comment-form button {
+  border: none;
+  background: none;
+  color: #3897f0;
+  font-weight: bold;
+  cursor: pointer;
+}
+.emoji-icon {
+  cursor: pointer;
+  font-size: 18px;
+  margin-right: 5px;
+  margin-top: 15px;
+}
+
+.emoji-wrapper {
+  position: relative;
+}
+
+.emoji-picker {
+  position: relative;
+  bottom: 45px;
+  left: 0;
+  z-index: 10;
+}

@@ -1,0 +1,93 @@
+.suggestions-section {
+  flex: 1;
+  max-width: 300px;
+  padding-top: 20px;
+  border-left: 1px solid #dbdbdb;
+  padding-left: 30px;
+}
+
+.suggestions-section p {
+  text-align: left;
+}
+
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.profile-box img,
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.profile-user-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.profile-username {
+  font-weight: bold;
+  color: #333;
+}
+
+.profile-fullname {
+  font-size: 0.85rem;
+  color: #777;
+  text-align: left;
+}
+
+.suggestions {
+  margin-top: 20px;
+  border-top: 1px solid #dbdbdb;
+}
+
+.suggestions-title {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.suggestion {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.suggestion img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.sugg-user-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.sugg-username {
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+}
+
+.sugg-fullname {
+  font-size: 0.85rem;
+  color: #777;
+  text-align: left;
+}
+
+.suggestion button {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+}
